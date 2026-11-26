@@ -16,6 +16,6 @@
     "astro": "^7.2.10",
     "katex": "0.16.47",
     "typescript": "^6.0.3",
-    "zuedocs": "0.1.30"
+    "zuedocs": "0.1.31"
   }
 }
